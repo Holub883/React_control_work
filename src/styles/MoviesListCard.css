@@ -1,0 +1,28 @@
+.movie-card {
+    width: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #1c1c1c;
+    color: white;
+    transition: transform 0.2s;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 8px;
+}
+
+.movie-title {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.genre-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 4px;
+}

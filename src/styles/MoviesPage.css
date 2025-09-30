@@ -1,0 +1,36 @@
+.movies-page {
+    padding: 16px;
+}
+
+.genres-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.genres-filter button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 20px;
+    background-color: #e50914;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.genres-filter button:hover {
+    background-color: #f40612;
+}
+
+.genres-filter button.active {
+    background-color: #ff0000;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    justify-items: center;
+}

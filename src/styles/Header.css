@@ -1,0 +1,28 @@
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background-color: #111;
+    color: white;
+}
+
+.app-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.search-input {
+    flex: 1;
+    margin: 0 16px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+.search-input:focus {
+    box-shadow: 0 0 4px #fff;
+}
+

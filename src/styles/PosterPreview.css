@@ -1,0 +1,14 @@
+.poster-container {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #333;
+}
+
+.poster-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* важливо, щоб не тягнулося */
+    display: block;
+}
